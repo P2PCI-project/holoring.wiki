@@ -1,0 +1,3 @@
+``
+this is the footer note of the wiki pages ...
+<script>console.log('testing');</script>
